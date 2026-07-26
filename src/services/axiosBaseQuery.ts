@@ -37,8 +37,8 @@ const axiosBaseQuery =
         error: {
           status: error.response?.status ?? error.status,
           code: error.response?.data?.ResponseCode ?? error.code,
-          message: error.response?.data.Message ?? error.message,
-          data: error.response?.data.Data,
+          message: error.response?.data?.Message ?? error.message,
+          data: error.response?.data?.Data,
         },
       };
     }
