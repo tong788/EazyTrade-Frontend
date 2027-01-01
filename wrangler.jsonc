@@ -1,11 +1,12 @@
 {
   "name": "eazytrade-frontend",
   "compatibility_date": "2026-12-31",
-
   "previews": {
     "vars": {
       "NEXT_PUBLIC_API_URL": "https://eazytrade-api.onrender.com"
     }
-  }
-  
+  },
+  "assets": {
+      "directory": "./dist"
+    }
 }
