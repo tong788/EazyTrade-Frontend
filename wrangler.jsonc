@@ -7,6 +7,6 @@
     }
   },
   "assets": {
-      "directory": "./out"
+      "directory": "./public"
     }
 }
